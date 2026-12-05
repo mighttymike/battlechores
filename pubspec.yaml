@@ -1,0 +1,54 @@
+name: battlechores
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 0.0.1+0000001
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fpdart: ^1.2.0
+  flutter_hooks: ^0.21.4
+  hooks_riverpod: ^3.5.0
+
+  material_ui: any
+dev_dependencies:
+  flutter_iconica_analysis:
+    git:
+      url: https://github.com/Iconica-Development/flutter_iconica_analysis
+      ref: 10.0.1
+flutter:
+  uses-material-design: true
+
+  
+  
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
