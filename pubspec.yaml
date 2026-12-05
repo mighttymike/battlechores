@@ -14,6 +14,12 @@ dependencies:
   hooks_riverpod: ^3.5.0
 
   material_ui: any
+  firebase_auth: ^7.1.0
+  firebase_core: ^5.2.0
+  cloud_firestore: ^7.2.0
+  go_router: ^18.1.5
+  google_fonts: ^9.0.0
+  font_awesome_flutter: ^11.0.0
 dev_dependencies:
   flutter_iconica_analysis:
     git:
