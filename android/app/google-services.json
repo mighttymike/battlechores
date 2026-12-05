@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "988093432601",
+    "project_id": "battlechores-58770",
+    "storage_bucket": "battlechores-58770.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988093432601:android:90bc68ba5577037fc2bb88",
+        "android_client_info": {
+          "package_name": "com.battlechores.battlechores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7Mv3In-W2qS_zLBll18swMuYAUjK5Cjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988093432601:android:377d8d581d2ca6f1c2bb88",
+        "android_client_info": {
+          "package_name": "com.example.battlechores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7Mv3In-W2qS_zLBll18swMuYAUjK5Cjo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
